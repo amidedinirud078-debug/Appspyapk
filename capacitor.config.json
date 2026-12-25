@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.spyapp",
+  "appName": "SpyCam",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
