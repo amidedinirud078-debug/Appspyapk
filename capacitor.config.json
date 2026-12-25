@@ -1,6 +1,15 @@
 {
-  "appId": "com.example.spyapp",
-  "appName": "SpyCam",
-  "webDir": "www",
-  "bundledWebRuntime": false
+  "appId": "com.appspy.client",
+  "appName": "AppSpyClient",
+  "webDir": "./public",
+  "bundledWebRuntime": false,
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 0
+    }
+  },
+  "server": {
+    "url": "http://localhost:3000", 
+    "cleartext": true
+  }
 }
