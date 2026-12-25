@@ -3,14 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Spy Cam</title>
+    <meta name="theme-color" content="#101318">
+    <title>Camera Preview</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div id="camera-container">
-        <video id="videoElement" autoplay playsinline muted></video>
-        <div id="status">Initializing...</div>
-    </div>
+    <main id="camera-container">
+        <video id="videoElement" autoplay playsinline muted aria-label="Live camera preview"></video>
+        <section id="controls" aria-label="Camera controls">
+            <p id="status" role="status" aria-live="polite">Camera is off. Start the camera when you are ready.</p>
+            <button id="toggleCamera" type="button">Start camera</button>
+        </section>
+    </main>
     <script src="app.js"></script>
 </body>
 </html>
